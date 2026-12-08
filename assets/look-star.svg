@@ -1,0 +1,21 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="44" height="43.51" viewBox="0 0 44 43.51" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Star" filter="url(#filter0_d_0_108)">
+<g clip-path="url(#clip0_0_108)">
+<foreignObject width="44" height="43.51" mask="url(#star-mask)"><div xmlns="http://www.w3.org/1999/xhtml" style="width:100%;height:100%;background:conic-gradient(from 224.7094deg at 10.4805% 9.0913%,#FFDB17 0deg,#FF3278 250.9614deg,#FFDB17 360deg);"></div></foreignObject>
+</g>
+</g>
+<defs><mask id="star-mask"><path d="M22 15L23.545 18.13L27 18.635L24.5 21.07L25.09 24.51L22 22.885L18.91 24.51L19.5 21.07L17 18.635L20.455 18.13L22 15Z" fill="white" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></mask>
+<filter id="filter0_d_0_108" x="0" y="0" width="44" height="44" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="2"/>
+<feGaussianBlur stdDeviation="8"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.09 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_108"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_108" result="shape"/>
+</filter>
+<clipPath id="clip0_0_108">
+<rect width="12" height="12" fill="white" transform="translate(16 14)"/>
+</clipPath>
+</defs>
+</svg>

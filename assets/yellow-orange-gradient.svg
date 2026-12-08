@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+  <defs>
+    <mask id="gradient-bounds"><rect width="100%" height="100%" fill="white" /></mask>
+  </defs>
+  <foreignObject width="100%" height="100%" mask="url(#gradient-bounds)"><div xmlns="http://www.w3.org/1999/xhtml" style="width:100%;height:100%;background:conic-gradient(from 224.7094deg at 10.4805% 9.0913%,#FFDB17 0deg,#FF3278 250.9614deg,#FFDB17 360deg);"></div></foreignObject>
+</svg>

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#ffffff" />
+  <title>Men’s wear — Storefront demo</title>
+  <link rel="stylesheet" href="mens-wear.css?v=20261126-nav3" />
+</head>
+<body>
+  <header class="store-header" id="store-header">
+    <div class="status-bar"><span>9:41</span><span class="status-icons">● ︱ ▰</span></div>
+    <div class="header-main">
+      <button class="back-button" aria-label="Go back"><img src="assets/figma-nav-chevron-left.svg" alt="" /></button>
+      <button class="delivery" type="button" aria-label="Choose delivery location">
+        <span class="delivery-orb">✦</span><span><small>Get faster delivery</small><strong>Select location <img src="assets/figma-nav-chevron-down.svg" alt="" /></strong></span>
+      </button>
+      <button class="compact-search" aria-label="Search"><img src="assets/figma-nav-search.svg" alt="" /></button>
+      <a class="wishlist" href="wishlist.html" aria-label="Open wishlist"><img src="assets/figma-nav-like.svg" alt="" /></a>
+      <button class="bag" aria-label="Shopping bag"><img src="assets/figma-nav-shopping-bag.svg" alt="" /></button>
+    </div>
+    <div class="search-sale-row">
+      <button class="search-bar" aria-label="Search products"><img src="assets/figma-nav-search.svg" alt="" /><span>Search for products</span></button>
+      <div class="sale-tile"><b>match<br />your vibe</b><span>↗</span></div>
+    </div>
+    <nav class="category-nav" aria-label="Shop categories">
+      <a class="category-card" href="#new"><img src="assets/nav-all.png" alt="" /><span>All</span></a>
+      <a class="category-card selected" href="#new"><img src="assets/nav-men.png" alt="" /><span>Men</span></a>
+      <a class="category-card" href="#new"><img src="assets/nav-women.png" alt="" /><span>Women</span></a>
+      <a class="category-card" href="#new"><img src="assets/nav-shoes.png" alt="" /><span>Shoes</span></a>
+      <a class="category-card" href="#new"><img src="assets/nav-accs.png" alt="" /><span>Accs</span></a>
+      <a class="category-card" href="#new"><img src="assets/nav-cardio.png" alt="" /><span>Cardio</span></a>
+      <a class="category-card" href="#new"><img src="assets/nav-massager.png" alt="" /><span>Massager</span></a>
+    </nav>
+  </header>
+
+  <main class="store-content">
+    <section class="hero" aria-label="Men’s new season collection">
+      <img class="hero-image" src="assets/mens-wear-hero.png" alt="Athlete lifting a medicine ball overhead" />
+      <div class="hero-copy"><h1>You’re meant to <i>sweat.</i></h1><p>NOT FEEL IT.</p><a href="#new">SHOP NOW <span>→</span></a></div>
+      <div class="hero-promo">FREE DELIVERY <b>•</b> EASY EXCHANGE &amp; RETURN <b>•</b> INSTANT REFUND</div>
+    </section>
+    <section class="category-feature">
+      <p>For every fitness goal</p><h2>Everything apparel</h2>
+      <div class="feature-grid">
+        <a href="#new"><img src="assets/category-shirts.png" alt="" /><span>T-shirts</span></a>
+        <a href="#new"><img src="assets/category-shoes.png" alt="" /><span>Shoes</span></a>
+        <a href="#new"><img src="assets/category-joggers.png" alt="" /><span>Joggers</span></a>
+        <a href="#new"><img src="assets/category-shorts.png" alt="" /><span>Shorts</span></a>
+        <a href="#new"><img src="assets/category-jackets.png" alt="" /><span>Jackets</span></a>
+        <a href="#new"><img src="assets/category-coords.png" alt="" /><span>Co-ord sets</span></a>
+      </div>
+    </section>
+    <section class="product-section" id="new"><div class="section-heading"><h2>What’s new?</h2><a href="#new">EXPLORE ALL</a></div>
+      <div class="product-row">
+        <article class="product-card"><div class="product-photo"><img src="assets/gallery-figma-a.png" alt="Black performance T-shirt" /><span>TOP PICK</span><b>★ 4.4</b></div><h3>Textured performance logo T-shirt</h3><p><strong>₹1200</strong> <del>MRP: 2500</del> <em>50% OFF</em></p><small>Get for ₹1,052 with coupon</small></article>
+        <article class="product-card"><div class="product-photo"><img src="assets/gallery-v2-b.png" alt="Performance T-shirt" /><span>TOP PICK</span><b>★ 4.4</b></div><h3>Everyday training T-shirt</h3><p><strong>₹1499</strong> <del>MRP: 2999</del> <em>50% OFF</em></p><small>Get for ₹1,299 with coupon</small></article>
+      </div>
+    </section>
+    <section class="activity"><h2>Shop by activity</h2><div><span>Training</span><span>Running</span><span>Yoga</span><span>Recovery</span></div></section>
+  </main>
+  <script src="mens-wear.js?v=20261126-nav3"></script>
+</body>
+</html>
