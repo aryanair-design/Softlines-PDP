@@ -609,18 +609,15 @@ html:has(.size-guide-dialog[open], .offers-dialog[open]) { overflow: hidden; }
 }
 
 @media (max-width: 389px) {
-  .preview-shell { justify-content: flex-start; overflow-x: auto; }
+  .preview-shell { justify-content: flex-start; overflow-x: clip; }
 }
 
 /* Cult promise strip — Figma 10256:85266 */
-/* The top divider extends .5px above the strip, so its visible edge sits 25px below Delivery. */
-.promise-section { display: flex; flex: none; flex-direction: column; gap: var(--space-3); width: 100%; margin-top: -14.5px; }
-.promise-divider { position: relative; height: 0; }
-.promise-divider img { position: absolute; top: -.5px; left: 0; display: block; }
+.promise-section { display: flex; flex: none; flex-direction: column; width: 100%; margin-top: -20px; }
 .promise-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-3); }
-.promise-item { display: flex; flex-direction: column; align-items: center; gap: 9px; height: 68.5px; }
+.promise-item { display: flex; flex-direction: column; align-items: center; gap: 9px; min-height: 68.5px; }
 .promise-icon { display: block; flex: none; }
-.promise-item p { flex: 1; align-content: center; width: 100%; margin: 0; color: var(--text-primary); font-size: var(--font-body-xsmall); line-height: 14px; font-weight: 500; letter-spacing: .4px; text-align: center; text-transform: uppercase; }
+.promise-item p { flex: 1; align-content: center; width: 100%; margin: 0; color: var(--text-primary); font-size: var(--font-body-small); line-height: var(--line-body-small); font-weight: 400; text-align: center; }
 
 @font-face { font-family: Ragam; font-style: normal; font-weight: 500; font-display: swap; src: url("assets/ragam-medium.ttf") format("truetype"); }
 @font-face { font-family: Afacad; font-style: normal; font-weight: 500; font-display: swap; src: url("assets/afacad-medium.ttf") format("truetype"); }
@@ -628,6 +625,7 @@ html:has(.size-guide-dialog[open], .offers-dialog[open]) { overflow: hidden; }
 .product-details { position: relative; display: flex; flex: none; flex-direction: column; gap: 40px; width: 100%; scroll-margin-top: 107px; }
 .product-details:has(> .key-features-disclosure:not([open])) { gap: var(--space-5); }
 .key-features-disclosure, .product-information-row { width: 100%; }
+.key-features-disclosure::before { content: ""; display: block; height: 1px; margin-bottom: 20px; background: var(--text-disabled); }
 .details-heading { display: flex; align-items: center; justify-content: space-between; gap: 10px; width: 350px; min-height: 24px; margin: 0; padding: 0; list-style: none; color: var(--text-primary); font-size: var(--font-body-large); line-height: 20px; font-weight: 600; cursor: pointer; }
 .details-heading::-webkit-details-marker { display: none; }
 .details-heading:focus-visible { outline: 2px solid var(--positive); outline-offset: 4px; border-radius: 2px; }

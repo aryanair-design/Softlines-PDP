@@ -870,6 +870,14 @@ window.addEventListener('resize', () => {
 });
 
 // Share the current product using the platform sheet, with a copy-link fallback.
+document.querySelector(".product-heart").addEventListener("click", (event) => {
+  const button = event.currentTarget;
+  const saved = button.getAttribute("aria-pressed") !== "true";
+  button.setAttribute("aria-pressed", String(saved));
+  button.setAttribute("aria-label", saved ? "Remove product from saved items" : "Save product");
+  button.querySelector("img").src = saved ? "assets/ds-icon-heart-filled.svg" : "assets/ds-icon-heart.svg";
+});
+
 document.querySelector(".product-share").addEventListener("click", async () => {
   const feedback = document.querySelector(".share-feedback");
   const product = { title: document.querySelector(".product-title").textContent, url: window.location.href.split("#")[0] };
